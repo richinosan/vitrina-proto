@@ -18,7 +18,7 @@ export PATH="$HOME/.local/bin:$PATH"
 .cursor/skills/verify-vitrina-proto/helpers/verify-vitrina-proto launch
 ```
 
-Ready when the command prints `launch: mise tools installed` and `mise exec -- buf --version` reports `1.72.0`.
+Ready when the command prints `launch: mise tools installed` and `mise exec -- buf --version` reports `1.76.0`.
 
 There is no long-lived server. Each drive runs commands and exits. Teardown for a run is `cleanup` (below), not a process stop.
 
